@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this solution, please cite it as below."
+title: "Positive Imaginary-Time Transfer and Local Estimation of a Golden-Rule Rate (PC-90911)"
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+repository-code: "https://github.com/bochencs/pc90911-positive-transfer-nonadiabatic-rate"
